@@ -1,0 +1,180 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-19 23:10:34.707732",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "vessel",
+  "imo_no",
+  "class",
+  "column_break_xqsp",
+  "certificate_no",
+  "date",
+  "place_of_service",
+  "section_break_wgwx",
+  "template_2",
+  "work_codes_2",
+  "preview_html_2",
+  "section_break_smsj",
+  "total_number_of_extinguishers_serviced",
+  "section_break_kfif",
+  "technical_description",
+  "section_break_zoeb",
+  "non_portable_fire_extinguisher",
+  "section_break_gbmb",
+  "approved",
+  "checked"
+ ],
+ "fields": [
+  {
+   "default": "CLAUDE",
+   "fieldname": "vessel",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "vessel",
+   "reqd": 1
+  },
+  {
+   "default": "9959840",
+   "fieldname": "imo_no",
+   "fieldtype": "Data",
+   "label": "IMO NO",
+   "reqd": 1
+  },
+  {
+   "default": "NKK",
+   "fieldname": "class",
+   "fieldtype": "Data",
+   "label": "Class",
+   "reqd": 1
+  },
+  {
+   "fieldname": "certificate_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Certificate No",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xqsp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "FUJAIRAH,UAE",
+   "fieldname": "place_of_service",
+   "fieldtype": "Data",
+   "label": "Place of Service",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_wgwx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_kfif",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "technical_description",
+   "fieldtype": "Table",
+   "label": "Technical Description",
+   "options": "Technical Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_zoeb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_smsj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_number_of_extinguishers_serviced",
+   "fieldtype": "Table",
+   "label": "TOTAL NUMBER OF EXTINGUISHERS SERVICED",
+   "options": "Extinguisher Total Count",
+   "reqd": 1
+  },
+  {
+   "fieldname": "non_portable_fire_extinguisher",
+   "fieldtype": "Table",
+   "label": "NON PORTABLE FIRE EXTINGUISHER ",
+   "options": "Non Portable Fire Extinguisher",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_gbmb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "approved",
+   "fieldtype": "Data",
+   "label": "Approved By",
+   "reqd": 1
+  },
+  {
+   "fieldname": "checked",
+   "fieldtype": "Data",
+   "label": "Checked By",
+   "reqd": 1
+  },
+  {
+   "fieldname": "template_2",
+   "fieldtype": "Link",
+   "label": "Template",
+   "options": "Fire Extinguisher Code Template",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_codes_2",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Work Codes",
+   "options": "Fire Extinguisher Template Table"
+  },
+  {
+   "fieldname": "preview_html_2",
+   "fieldtype": "HTML",
+   "label": "Preview"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-24 18:47:11.574643",
+ "modified_by": "Administrator",
+ "module": "BlueTech",
+ "name": "Fire Extinguisher",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -5,6 +5,9 @@ app_description = "BlueTech Customization"
 app_email = "info@wahni.com"
 app_license = "agpl-3.0"
 
+
+
+
 # Apps
 # ------------------
 
